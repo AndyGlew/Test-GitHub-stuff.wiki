@@ -1,0 +1,15 @@
+Welcome to the Test-GitHub-stuff wiki!
+
+Repo to try out tests on GitHub stuff (and avoid corrupting working repos)
+
+Like: 
+
+* Creating subdirectories in the wiki instead of the repo
+  *  using relative links to other files inside the wiki
+     *  basically, trying to make AsciiDoc more like a wiki and less like a document processing language
+     *  AsciiDoc linking is easier to internal labels and harder to external
+
+*  placing makefiles to generatte HTML, e.g. include expansion
+
+ and so on
+
