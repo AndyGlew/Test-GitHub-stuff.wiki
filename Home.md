@@ -14,6 +14,11 @@ Like:
  and so on
 
 
+
+[[Q: why am I trying to do non-wiki-stuff in the GitHub wiki?]]
+
+
+
 [[AsciiDoc in wiki?]]
 
 [[Q: what happens when the same basename appears both as a .md and a .asciidoc? A: BAD!!]]
