@@ -1,3 +1,12 @@
+Q: can I use subdirectories in a GitHub wiki? 
+
+A: yes, but... problems
+
+BOTTOM LINE: 
+* maybe nice to organize files when you got clone
+* but risky - easy to lose stuff
+* probably not worth doing
+
 
 A: it looks like I can, but...
 * [[file-in-subdir]] --links-to--> subdir/file-in-subdir
