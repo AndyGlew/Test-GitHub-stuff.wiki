@@ -16,7 +16,7 @@ Like:
 
 
 
-Q: can I use subdirectories in a GitHub wiki?
+[[Q: can I use subdirectories in a GitHub wiki? A: yes, but... problems]]
 
 
 A: it looks like I can, but...
@@ -30,7 +30,7 @@ Q: what happens when the same filename is in both parent and child directories? 
 * A: it seems
    1. the wiki walks the tree
    2. but then munges the filename, eliminating the subdir path
-   * resulting in two links in the sidebar 
+   * resulting in two links in the sidebar
        * sidebar
             * Pages 4
             * Home
