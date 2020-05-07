@@ -13,3 +13,19 @@ Like:
 
  and so on
 
+
+
+
+Q: can I use subdirectories in a GitHub wiki?
+
+
+A: it looks like I can, but...
+* [[file-in-subdir]] --links-to--> subdir/file-in-subdir
+* links with a subdir relative part fail
+   * [[subdir/file-in-subdir]]
+   * [[subdir/new-file-in-subdir]]
+i.e. it almost looks like the GitHub wiki walks the whole tree, as if with `find`
+
+Q: what happens when the same filename is in both parent and child directories?  Does one win?
+
+Q: can I use subdir/ in other link formats, not \[[link]]?
