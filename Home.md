@@ -14,6 +14,7 @@ Like:
  and so on
 
 
+[[AsciiDoc in wiki?]]
 
 
 [[Q: can I use subdirectories in a GitHub wiki? A: yes, but... problems]]
