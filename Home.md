@@ -13,3 +13,11 @@ Like:
 
  and so on
 
+
+
+
+Q: can I use subdirectories in a GitHub wiki?
+* [[file-in-subdir]]
+* [[subdir/file-in-subdir]]
+* [[subdir/new-file-in-subdir]]
+
