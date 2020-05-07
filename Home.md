@@ -2,7 +2,7 @@ Welcome to the Test-GitHub-stuff wiki!
 
 Repo to try out tests on GitHub stuff (and avoid corrupting working repos)
 
-Like: 
+Like:
 
 * Creating subdirectories in the wiki instead of the repo
   *  using relative links to other files inside the wiki
@@ -27,5 +27,7 @@ A: it looks like I can, but...
 i.e. it almost looks like the GitHub wiki walks the whole tree, as if with `find`
 
 Q: what happens when the same filename is in both parent and child directories?  Does one win?
+* same-filename-in-parent-and-child-dir.md
+* [[same-filename-in-parent-and-child-dir]]
 
 Q: can I use subdir/ in other link formats, not \[[link]]?
