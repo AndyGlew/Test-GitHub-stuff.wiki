@@ -21,5 +21,11 @@ If I write a doc in the wiki, I would want to version the wiki and tools togethe
 
 # want subdirectories / subwikis (FAIL)
 
+# Lossage
+
+Things that don't work as well in a GitHub wiki as they do an actual GitHub repo file:
+
+GitHub repo files can refer to issues as simply #1, issue number. This does not work in the wiki :-(
+
 
 
