@@ -2,6 +2,11 @@ Q: why am I trying to do non wiki stuff in the GitHub wiki?
 
 A: ...
 
+NOTE: for the https://github.com/AndyGlew/Ri5-stuff wiki, CMOs draft proposal, I managed to do most of this, building the document PDF and HTML from the wiki. 
+* TBD: link to a proper place explaining how and why - living in a Test wiki not appropriate
+
+
+
 # Doc in wiki with tools
 
 I would like to write documents in the GitHub wiki, and have tools that can extract a subset of the wiki pages and create a nice printed PDF of them.
