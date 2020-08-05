@@ -27,7 +27,7 @@ Things that don't work as well in a GitHub wiki as they do an actual GitHub repo
 
 GitHub repo files can refer to issues as simply #1, issue number. This does not work in the wiki :-(
 
-see https://github.com/AndyGlew/Test-GitHub-stuff/issues/1, I wish I could reference as #1 in the wiki the same way I can reference it in the repo
+See https://github.com/AndyGlew/Test-GitHub-stuff/issues/1, I wish I could reference as #1 in the wiki the same way I can reference it in the repo
 
 
 
