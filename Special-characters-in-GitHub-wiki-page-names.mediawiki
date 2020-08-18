@@ -43,8 +43,8 @@ e.g. I like i=using interval notation using [] and ()
 * closed: [lwb,upb]
 * open: (lwb,ubp)
 * half-open: [lwb,lwb+size)
-**  which I often abbreviate as [lwb,+size) or [lwb/+size)
-**  this is the standard interval used for block operations like  memcopy and capabilities such as in Intel MPX
+** which I often abbreviate as [lwb,+size) or [lwb/+size)
+** this is the standard interval used for block operations like  memcopy and capabilities such as in Intel MPX
 
 e.g. I like using Cartesian alternatives
 * [{a,b}{1,2} --> a1 a2 b1 b2]
