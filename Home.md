@@ -9,7 +9,7 @@ Like:
      *  basically, trying to make AsciiDoc more like a wiki and less like a document processing language
      *  AsciiDoc linking is easier to internal labels and harder to external
 
-*  placing makefiles to generatte HTML, e.g. include expansion
+*  placing makefiles to generate HTML, e.g. include expansion
 
  and so on
 
@@ -23,3 +23,7 @@ Like:
 [[Q what happens when the same basename appears both as a .md and a .asciidoc A BAD STUFF]]
 
 [[Q can I use subdirectories or slashes in a GitHub wiki A yes, but... problems]]
+
+--
+
+[[Special characters in GitHub wiki page names]]
