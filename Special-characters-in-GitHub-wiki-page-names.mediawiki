@@ -85,11 +85,11 @@ FAIL-SPACED: broken. not reversible. typically maps to - in URL and a blank spac
 * %3A - [[special character in link page name : colon]]
 * %3B - [[special character in link page name ; semicolon]]
 * OK - [[special character in link page name " double quote ]]
-   * I am a bit surprised to see  " in a URL.
-   *  it may be allowed, but in the scripting language it is a bubble waiting to  happen
+** I am a bit surprised to see  " in a URL.
+**  it may be allowed, but in the scripting language it is a bubble waiting to  happen
 * %27 - [[special character in link page name ' single quote ]]
 * FAIL-SPACED - [[special character in link page name <> angle brackets ]]
-*  %2C - [[special character in link page name , comma]]
+* %2C - [[special character in link page name , comma]]
 * OK - [[special character in link page name . period]]
 * %3F - [[special character in link page name ? Question Mark ]]
 * FAIL-SPACED - [[special character in link page name / slash]]
