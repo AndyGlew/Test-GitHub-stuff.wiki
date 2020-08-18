@@ -1,3 +1,8 @@
+NOTE: 2020-08-18: Renaming file to eliminate special characters in filename. note that most eliminate both special characters that are urlencode, and characters that are disallowed by cygwin/Windows, which is where I'm currently editing it.
+
+---
+
+
 Q: why am I trying to do non wiki stuff in the GitHub wiki?
 
 A: ...
