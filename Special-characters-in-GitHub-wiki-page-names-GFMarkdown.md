@@ -1,0 +1,37 @@
+== Tests of FreeLinks -  special characters  in internal links
+
+OK: character appears in link and title and URL
+
+%XX: character appears in page title and link and is ASCII hex encoded in URL
+
+FAIL-SPACED: broken. not reversible. typically maps to - in URL and a blank space in page title
+
+* OK - [[special character in link page name X]]
+* OK - [[special character in link page name ~ tilde]]
+* %60 - [[special character in link page name ` backtick]]
+* %21 - [[special character in link page name !  Exclamation Mark]]
+* %23 - [[special character in link page name # hash sign]]
+* %25 - [[special character in link page name %  percent]]
+* %5E - [[special character in link page name  ^  caret]]
+* %26 - [[special character in link page name  &  ampersand]]
+* %2A - [[special character in link page name * asterisk]]
+* %28 %29 - [[special character in link page name ()  round brackets]]
+* OK - [[special character in link page name _ underscore]]
+* FAIL-SPACED - [[special character in link page name - hyphen]]
+* FAIL-SPACED - [[special character in link page name  + plus]]
+*  %3D - [[special character in link page name  = equals]]
+* %7B  %7D - [[special character in link page name {}  curly braces]]
+* %5B %5D - [[special character in link page name []  square brackets]]
+* FAIL pipe sign | - Maybe my broken
+* %5C - [[special character in link page name \ back slash]]
+* %3A - [[special character in link page name : colon]]
+* %3B - [[special character in link page name ; semicolon]]
+* OK - [[special character in link page name " double quote ]]
+** I am a bit surprised to see  " in a URL.
+**  it may be allowed, but in the scripting language it is a bubble waiting to  happen
+* %27 - [[special character in link page name ' single quote ]]
+* FAIL-SPACED - [[special character in link page name <> angle brackets ]]
+* %2C - [[special character in link page name , comma]]
+* OK - [[special character in link page name . period]]
+* %3F - [[special character in link page name ? Question Mark ]]
+* FAIL-SPACED - [[special character in link page name / slash]]
