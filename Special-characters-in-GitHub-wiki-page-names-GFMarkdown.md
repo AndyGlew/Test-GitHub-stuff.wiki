@@ -6,6 +6,10 @@ OK: character appears in link and title and URL
 
 FAIL-SPACED: broken. not reversible. typically maps to - in URL and a blank space in page title
 
+AFAICT GitHub's Markdown and Mediawiki double square bracket links treat special characters the same way.
+
+* TBD: test exhaustively
+
 * OK - [[special character in link page name X]]
 * OK - [[special character in link page name ~ tilde]]
 * %60 - [[special character in link page name ` backtick]]
