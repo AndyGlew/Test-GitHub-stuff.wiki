@@ -21,7 +21,5 @@ Like:
 [[AsciiDoc in wiki?]]
 
 [[Q what happens when the same basename appears both as a .md and a .asciidoc A BAD STUFF]]
-[[Q-what-happens-when-the-same-basename-appears-both-as-a-.md-and-a-.asciidoc-A-BAD-STUFF]]
-
 
 [[Q: can I use subdirectories in a GitHub wiki? A: yes, but... problems]]
