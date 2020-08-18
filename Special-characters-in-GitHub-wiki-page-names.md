@@ -1,8 +1,14 @@
 I like having special characters and wiki page names.
 
+Why?  Basically because I like using natural notations in page totles- or at least links.
+
+## Page Name vs URL Encoded (with Extensions) vs Link Transformations
+
+By "Page Name" I mean the title that typically appears at the top of a wiki page.
+
+Also, the page name that is placed within wiki compact links, like \[\[square bracket links\]\]
+
 ##  examples of why I like special characters in wiki page names
-
-
 
 e.g. I like using Q/A format -  yes, even in page names
 * [[Q:  here is a question?]]  that will be discussed in a page name
