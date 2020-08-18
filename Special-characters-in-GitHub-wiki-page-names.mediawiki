@@ -46,29 +46,45 @@ e.g. I like i=using interval notation using [] and ()
   *  which I often abbreviate as [lwb,+size) or [lwb/+size)
   *  this is the standard interval used for block operations like  memcopy and capabilities such as in Intel MPX
 
-e.g. I like using Cartesian alternatives 
+e.g. I like using Cartesian alternatives
 * [{a,b}{1,2} --> a1 a2 b1 b2]
 
 e.g. I might like to put regexps in a page title
 * [all ADD.* instructions]
 
-#  or at least auto URL encode in links 
-e.g. enter [special-question?-:-/] 
+#  or at least auto URL encode in links
+e.g. enter [special-question?-:-/]
 * generate URL encoded page name [special-%3F-%3F]
 
 == Tests of FreeLinks -  special characters  in internal links
 
 * [[special character in link page name X]]
 * [[special character in link page name ~ tilde]]
-* [[special character in link page name ]]
-* [[special character in link page name ]]
-* [[special character in link page name ]]
-* [[special character in link page name ]]
-* [[special character in link page name ]]
-* [[special character in link page name ]]
-* [[special character in link page name ]]
-* [[special character in link page name ]]
-* [[special character in link page name ]]
+* [[special character in link page name ` backtick]]
+* [[special character in link page name !  Exclamation Mark]]
+* [[special character in link page name # hash sign]]
+* [[special character in link page name %  percent]]
+* [[special character in link page name  ^  caret]]
+* [[special character in link page name  &  ampersand]]
+* [[special character in link page name * asterisk]]
+* [[special character in link page name ()  round brackets]]
+* [[special character in link page name _ underscore]]
+* [[special character in link page name - hyphen]]
+* [[special character in link page name  + plus]]
+* [[special character in link page name  = equals]]
+* [[special character in link page name {}  curly braces]]
+* [[special character in link page name []  square brackets]]
+* [[special character in link page name \| pipe sign]]
+* [[special character in link page name \ back slash]]
+* [[special character in link page name : colon]]
+* [[special character in link page name ; semicolon]]
+* [[special character in link page name " double quote ]]
+* [[special character in link page name ' single quote ]]
+* [[special character in link page name <> angle brackets ]]
+* [[special character in link page name , comma]]
+* [[special character in link page name . period]]
+* [[special character in link page name ? Question word ]]
+* [[special character in link page name / slash]]
 
 
 
