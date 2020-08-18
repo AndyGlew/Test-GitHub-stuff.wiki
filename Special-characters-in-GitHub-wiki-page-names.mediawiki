@@ -56,6 +56,21 @@ e.g. I might like to put regexps in a page title
 e.g. enter [special-question?-:-/] 
 * generate URL encoded page name [special-%3F-%3F]
 
+== Tests of FreeLinks -  special characters  in internal links
+
+* [[special character in link page name X]]
+* [[special character in link page name ~ tilde]]
+* [[special character in link page name ]]
+* [[special character in link page name ]]
+* [[special character in link page name ]]
+* [[special character in link page name ]]
+* [[special character in link page name ]]
+* [[special character in link page name ]]
+* [[special character in link page name ]]
+* [[special character in link page name ]]
+* [[special character in link page name ]]
+
+
 
 
 == GitHub markdown onrepo and wiki differ ==
