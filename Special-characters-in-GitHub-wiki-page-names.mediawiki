@@ -20,11 +20,11 @@ Flexible compact links are what calls FreeLinks: almost...
 
 **  problems with free links
 
- first, not all wikis support free links, with arbitrary syntax.   this GitHub wiki is a classic bad example
+First, not all wikis support free links, with arbitrary syntax.   this GitHub wiki is a classic bad example
 
- second,  I like wikis  that represent wiki pages as files.   However, this means that there must also be a mapping between the page title and the file name.
+Second,  I like wikis  that represent wiki pages as files.   However, this means that there must also be a mapping between the page title and the file name.
 
- e.g. for this GitHub wiki, I am editing it in cygwin on Windows.  so, although the GitHub wiki allows colons in  page titles, and also in the filenames when a git clone of the wiki repo is made, Windows does not allow colons in filenames.
+E.g. for this GitHub wiki, I am editing it in cygwin on Windows.  so, although the GitHub wiki allows colons in  page titles, and also in the filenames when a git clone of the wiki repo is made, Windows does not allow colons in filenames.
 
 
 
@@ -58,15 +58,11 @@ e.g. enter [special-question?-:-/]
 
 == Tests of FreeLinks -  special characters  in internal links
 
-OK:
-    character appears in link and title and URL
+OK: character appears in link and title and URL
 
-%XX:
-     character appears in page title and link and is ASCII hex encoded in URL
+%XX: character appears in page title and link and is ASCII hex encoded in URL
 
-FAIL-SPACED:
-      broken:  not reversible
-      typically maps to - in URL and a blank space in page title
+FAIL-SPACED: broken. not reversible. typically maps to - in URL and a blank space in page title
 
 * OK - [[special character in link page name X]]
 * OK - [[special character in link page name ~ tilde]]
