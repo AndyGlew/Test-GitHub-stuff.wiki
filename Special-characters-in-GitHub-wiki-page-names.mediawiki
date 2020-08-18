@@ -26,6 +26,12 @@ Second,  I like wikis  that represent wiki pages as files.   However, this means
 
 E.g. for this GitHub wiki, I am editing it in cygwin on Windows.  so, although the GitHub wiki allows colons in  page titles, and also in the filenames when a git clone of the wiki repo is made, Windows does not allow colons in filenames.
 
+Also, GitHub supports multiple markdown syntaxes (e.g. Markdown, MediaWiki, AsciiDoc),
+and there are differences between the rendering of Markdown in the repo and the corresponding wiki.
+
+This pagew is mediawiki.
+
+See also [[Special-characters-in-GitHub-wiki-page-names-GFMarkdown]].
 
 
 ==  examples of why I like special characters in wiki page names ==
