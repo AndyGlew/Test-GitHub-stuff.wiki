@@ -1,6 +1,8 @@
 I like having special characters and wiki page names.
 
-##  examples of why I might like special characters in wiki page names
+##  examples of why I like special characters in wiki page names
+
+
 
 e.g. I like using Q/A format -  yes, even in page names
 * ![[Q:  here is a question?]]  that will be discussed in a page name
