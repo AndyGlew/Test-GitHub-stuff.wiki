@@ -25,5 +25,5 @@ e.g. I might like to put regexps in a page title
 * [all ADD.* instructions]
 
 #  or at least auto URL encode in links 
-e.g. enter [special-questgion?-:-/] 
+e.g. enter [special-question?-:-/] 
 * generate URL encoded page name [special-%3F-%3F]
