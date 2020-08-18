@@ -84,8 +84,7 @@ FAIL-SPACED:
 *  %3D - [[special character in link page name  = equals]]
 * %7B  %7D - [[special character in link page name {}  curly braces]]
 * %5B %5D - [[special character in link page name []  square brackets]]
-* FAIL - [ [special character in link page name \| pipe sign] ]
-    * But maybe my user error
+* FAIL pipe sign | - Maybe my broken
 * %5C - [[special character in link page name \ back slash]]
 * %3A - [[special character in link page name : colon]]
 * %3B - [[special character in link page name ; semicolon]]
