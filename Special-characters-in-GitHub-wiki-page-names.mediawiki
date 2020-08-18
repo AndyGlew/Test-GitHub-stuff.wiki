@@ -9,6 +9,13 @@ By "Page Name" I mean the title that typically appears at the top of a wiki page
 Also, the page name that is placed within wiki compact links, like `[[square bracket links]]`
 
 
+Flexible compact links are what calls FreeLinks:
+* Can links containing any character (including spaces) be created?
+* https://www.wikimatrix.org/compare/dokuwiki+mediawiki+xwiki+moinmoin+foswiki+tracwiki
+
+
+
+
 
 ==  examples of why I like special characters in wiki page names ==
 
