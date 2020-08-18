@@ -3,7 +3,7 @@ I like having special characters and wiki page names.
 ##  examples of why I might like special characters in wiki page names
 
 e.g. I like using Q/A format -  yes, even in page names
-* [Q:  here is a question?]  that will be discussed in a page name
+* \[[Q:  here is a question?]]  that will be discussed in a page name
 * [Q:  here is a question? A: here is answer.]
 
 e.g.  when the  standard notation or terminology uses slashes,  I would like to use slash in the page name
