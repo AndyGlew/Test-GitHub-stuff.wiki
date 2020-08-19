@@ -35,7 +35,7 @@ Ugly %encoding
 * ( )  parentheses, round brackets
 *  =  equals
 *  { }  curly braces
-*  [ ]  square brackets
+*  \[ \]  square brackets
 * | pipe sign
 * \\ back /
 * :  colon
