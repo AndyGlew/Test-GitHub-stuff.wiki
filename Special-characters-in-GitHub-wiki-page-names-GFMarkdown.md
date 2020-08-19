@@ -1,12 +1,16 @@
 ## Summary of Characters to Avoid
 
-GitHub wiki
+GitHub wiki Markdown
 
 * \-  hyphen
 * \+   plus
 * | pipe
 * < >  angle brackets
 * /  forward slash
+* & becomes \&amp; in page title
+
+In mediawiki & is allowed in Internal links
+
 
 Linux
 
