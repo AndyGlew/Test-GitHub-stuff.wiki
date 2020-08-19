@@ -31,7 +31,10 @@ and there are differences between the rendering of Markdown in the repo and the 
 
 This pagew is mediawiki.
 
-See also [[Special-characters-in-GitHub-wiki-page-names-GFMarkdown]].
+See also [[Special-characters-in-GitHub-wiki-page-names-GFMarkdown]]. 
+
+* AFAICT GitHub's Markdown and Mediawiki double square bracket links treat special characters the same way.
+  * TBD: rest ewxhaustively
 
 
 ==  examples of why I like special characters in wiki page names ==
