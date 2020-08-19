@@ -1,8 +1,9 @@
 ## Summary of Characters to Avoid
 
 GitHub wiki
-* -  hyphen
-* +   plus
+
+* \-  hyphen
+* \+   plus
 * | pipe
 * < >  angle brackets
 * /  forward slash
