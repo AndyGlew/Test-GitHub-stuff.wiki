@@ -27,7 +27,7 @@ Ugly %encoding
 
 *  ` Back tick
 * ! Exclamation mark
-*  # hash sign
+*  \# hash sign
 *   % percent
 *  ^  caret
 *  &  ampersand
