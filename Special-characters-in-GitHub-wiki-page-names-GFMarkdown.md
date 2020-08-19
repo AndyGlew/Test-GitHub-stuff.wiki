@@ -1,3 +1,52 @@
+## Summary of Characters to Avoid
+
+GitHub wiki
+* -  hyphen
+* +   plus
+* | pipe
+* < >  angle brackets
+* /  forward slash
+
+Linux
+
+* / forward slash
+
+Windows
+
+* < (less than)
+* > (greater than)
+* : (colon - sometimes works, but is actually NTFS Alternate Data Streams)
+* " (double quote)
+* / (forward slash)
+* \ (backslash)
+* | (vertical bar or pipe)
+* ? (question mark)
+* (asterisk)
+
+Ugly %encoding
+
+*  ` Back tick
+* ! Exclamation mark
+*  # hash sign
+*   % percent
+*  ^  caret
+*  &  ampersand
+* * asterisk
+* ( )  parentheses, round brackets
+*  =  equals
+*  { }  curly braces
+*  [ ]  square brackets
+* | pipe sign
+* \\ back /
+* :  colon
+* ; Semicolon
+* "  double quote
+* '  single quote
+* < >  angle brackets
+* , Comma
+* ? Question Mark
+* /  slash
+
 ## Tests of FreeLinks -  special characters  in internal links
 
 This is Markdown.
