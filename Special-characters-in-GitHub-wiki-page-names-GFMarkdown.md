@@ -14,14 +14,14 @@ Linux
 Windows
 
 * < (less than)
-* > (greater than)
+* \> (greater than)
 * : (colon - sometimes works, but is actually NTFS Alternate Data Streams)
 * " (double quote)
 * / (forward slash)
 * \ (backslash)
 * | (vertical bar or pipe)
 * ? (question mark)
-* (asterisk)
+* \* (asterisk)
 
 Ugly %encoding
 
@@ -31,7 +31,7 @@ Ugly %encoding
 *   % percent
 *  ^  caret
 *  &  ampersand
-* * asterisk
+* \* asterisk
 * ( )  parentheses, round brackets
 *  =  equals
 *  { }  curly braces
