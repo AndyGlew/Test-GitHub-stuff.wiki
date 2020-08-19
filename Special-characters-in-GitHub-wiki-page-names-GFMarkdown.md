@@ -18,7 +18,7 @@ W/L:
 
 
 | Wiki | W/L | link |
-|------|------|
+|------|------|-----|
 | OK	|	y	|	[[special character in link page name X]]	|
 | OK	|		|	[[special character in link page name ~ tilde]]	|
 | %60	|		|	[[special character in link page name ` backtick]]	|
