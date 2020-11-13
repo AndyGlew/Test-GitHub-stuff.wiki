@@ -1,0 +1,18 @@
+
+Use AsciiDoc instead as per suggestion from this comment. For example:
+
+:toc: macro
+:toc-title:
+:toclevels: 99
+# Title
+
+toc::[]
+
+## A
+
+### A2
+
+## B
+
+### B2
+Check the example at littlebits/react-popover (README.adoc).
