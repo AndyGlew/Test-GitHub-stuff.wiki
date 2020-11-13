@@ -1,4 +1,5 @@
-Rumor has it that you can use the Mediawiki 
+Rumor has it that you can use the Mediawiki __TOC__ directive to create a page table of contents.
+(Whole wiki table f contents, probably not.)
 
 
 __TOC__
