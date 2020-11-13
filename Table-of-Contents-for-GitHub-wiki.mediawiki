@@ -1,5 +1,9 @@
-Rumor has it that you can use the Mediawiki __TOC__ directive to create a page table of contents.
-(Whole wiki table f contents, probably not.)
+The GitHub wiki (Gollum derived) supports multiple wiki page formats.
+
+You can use the Mediawiki <nowiki>__TOC__</nowiki> directive to create a page table of contents.
+(Whole wiki table of contents, probably not.)
+
+None pf the other wiki page formats have this ability :-(.
 
 
 __TOC__
