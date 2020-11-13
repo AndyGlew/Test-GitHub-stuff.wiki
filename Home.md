@@ -18,13 +18,15 @@ Like:
 # [[Q why am I trying to do non-wiki-stuff in the GitHub wiki]]
 
 
-[[AsciiDoc in wiki?]]
+# [[AsciiDoc in wiki?]]
 
 [[Q what happens when the same basename appears both as a .md and a .asciidoc A BAD STUFF]]
 
+# Subdirectories in wiki 
 [[Q can I use subdirectories or slashes in a GitHub wiki A yes, but... problems]]
 
---
+# [[Non-wiki files in wiki]]
+
 
 # [[Special characters in GitHub wiki page names]]
 
