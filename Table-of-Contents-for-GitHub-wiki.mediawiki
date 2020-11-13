@@ -1,0 +1,17 @@
+Rumor has it that you can use the Mediawiki 
+
+
+__TOC__
+
+directive in a GitHub wiki page.
+
+
+== Level 2 ==
+
+=== Level 3 ===
+
+==== Level 4 ====
+
+===== Level 5 =====
+
+====== Level 6 ======
