@@ -6,7 +6,11 @@ Use AsciiDoc instead as per suggestion from this comment. For example:
 :toclevels: 99
 # Title
 
+Table of contents should go just below here
+
 toc::[]
+
+Table of contents should go just above here
 
 ## A
 
