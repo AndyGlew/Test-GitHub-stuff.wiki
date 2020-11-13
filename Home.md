@@ -26,4 +26,7 @@ Like:
 
 --
 
-[[Special characters in GitHub wiki page names]]
+# [[Special characters in GitHub wiki page names]]
+
+
+# [[Table of Contents for GitHub wiki]]
