@@ -15,7 +15,7 @@ Like:
 
 
 
-[[Q why am I trying to do non-wiki-stuff in the GitHub wiki]]
+# [[Q why am I trying to do non-wiki-stuff in the GitHub wiki]]
 
 
 [[AsciiDoc in wiki?]]
